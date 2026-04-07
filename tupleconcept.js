@@ -1,0 +1,12 @@
+var person = ["Jahan", 500];
+var user;
+user = ["Jahan", 100, false];
+console.log(person[0]);
+console.log(user[1]);
+var data = [["Jahan", 120, true], ["Tanvir", 150, false]];
+console.log(data[0][1]);
+console.log(data[1][0]);
+data.push(["Amrin", 15, false]);
+console.log(data);
+user.push("Ravi", 200);
+console.log(user);
